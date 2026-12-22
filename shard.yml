@@ -1,0 +1,10 @@
+name: ara3899
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessibility Atlas — accessibility evaluator for cognitive support with a local checklist and exportable report (ARA 3899, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3899:
+    main: src/main.cr
